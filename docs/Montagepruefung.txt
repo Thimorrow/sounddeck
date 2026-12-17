@@ -1,0 +1,63 @@
+M3 floor 0.0
+M3 cover 0.0
+M3 PCB 0.0
+M3 insert 0.0
+insert seat 0.0
+Head to desk (min.) 0.945
+M3 floor 0.0
+M3 cover 0.0
+M3 PCB 0.0
+M3 insert 0.0
+insert seat 0.0
+Head to desk (min.) 5.856
+M3 floor 0.0
+M3 cover 0.0
+M3 PCB 0.0
+M3 insert 0.0
+insert seat 0.0
+Head to desk (min.) 0.945
+M3 floor 0.0
+M3 cover 0.0
+M3 PCB 0.0
+M3 insert 0.0
+insert seat 0.0
+Head to desk (min.) 5.856
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+DSA stroke 0.0
+USB plug 0.0
+USB plug bottom 0.0
+XIAO upper 0.0
+XIAO lower 0.0
+XIAO diode 0.0
+XIAO PCB 0.0
+Encoder upper 0.0
+Encoder lower 0.0
+Encoder diode 0.0
+Encoder PCB 0.0
+Display upper 0.0
+Display lower 0.0
+Display diode 0.0
+Display PCB 0.0
+Tray vs lid 0.0
+Tray vs PCB 0.0
+Cover vs PCB 0.0
+Tray vs diodes 0.0
+Cover vs diodes 0.0
+PCB vs diodes 0.0
+Core thickness 1.51
+Nominal PCB upper envelope 0.0
+Mechanical checks complete
+Deck True True 1 [97.        87.        17.3499999]
+Boden True True 1 [97.         87.95242405 17.04727364]
+Knopf True True 1 [16.29999924 16.29714966 15.64999962]
+Passprobe True True 1 [55. 14.  7.]

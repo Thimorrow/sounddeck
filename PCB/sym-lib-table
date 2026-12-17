@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Hackpad_XIAO")(type "KiCad")(uri "${KIPRJMOD}/HackpadLib/XIAO_RP2040.kicad_sym")(options "")(descr "Hack Club XIAO"))
+  (lib (name "Hackpad_LED")(type "KiCad")(uri "${KIPRJMOD}/HackpadLib/SK6812MINI-E.kicad_sym")(options "")(descr "Hack Club LED"))
+  (lib (name "Deck")(type "KiCad")(uri "${KIPRJMOD}/HackpadLib/Deck.kicad_sym")(options "")(descr "Sounddeck"))
+)

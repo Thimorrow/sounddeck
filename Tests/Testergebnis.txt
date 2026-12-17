@@ -1,0 +1,26 @@
+test_all_shortcuts (test_firmware.Test.test_all_shortcuts) ... ok
+test_bounce (test_firmware.Test.test_bounce) ... ok
+test_cancel (test_firmware.Test.test_cancel) ... ok
+test_chord_octave_and_mode (test_firmware.Test.test_chord_octave_and_mode) ... ok
+test_diagnostic (test_firmware.Test.test_diagnostic) ... ok
+test_encoder_both_directions (test_firmware.Test.test_encoder_both_directions) ... ok
+test_flash_fallback (test_firmware.Test.test_flash_fallback) ... ok
+test_oled (test_firmware.Test.test_oled) ... ok
+test_random (test_firmware.Test.test_random) ... ok
+test_record_six (test_firmware.Test.test_record_six) ... ok
+test_usb_reports (test_firmware.Test.test_usb_reports) ... ok
+test_held_key_blocks_output (test_startup.Start.test_held_key_blocks_output) ... ok
+test_start_play_mode_note_and_release (test_startup.Start.test_start_play_mode_note_and_release) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.011s
+
+OK
+('TEST', 'Taste testen')
+('TEST', 'SW12 an')
+('TEST', 'SW4 an')
+('TEST', 'SW4 aus')
+('TEST', 'Knopf an')
+('TEST', 'Knopf aus')
+('TEST', 'SW1 an')
+('TEST', 'SW1 aus')

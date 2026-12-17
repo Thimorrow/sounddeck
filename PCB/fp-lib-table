@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Hackpad")(type "KiCad")(uri "${KIPRJMOD}/HackpadLib/footprints.pretty")(options "")(descr "Hack Club care package"))
+)

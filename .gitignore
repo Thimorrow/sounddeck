@@ -1,0 +1,11 @@
+.DS_Store
+*.kicad_prl
+*-backups/
+~*
+__pycache__/
+*.lck
+*.app/
+production/Sounddeck-Mac.zip
+production/README.md
+production/Bedienung.md
+.gitkeep
